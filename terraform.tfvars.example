@@ -1,0 +1,5 @@
+boundary_addr     = "https://hcpboundaryclusterid.boundary.hashicorp.cloud"
+boundary_username = "admin"
+boundary_password = "Password1213"
+boundary_org_name = "org-name"
+user_mail         = "usertoadd@example.com"
